@@ -23,11 +23,12 @@ jupyter notebook cv2test.ipynb
 
 ## Notes
 
-- `WorkingWithImages.ipynb` reads `DogImage.jpg`, which is in the `ml-facial-recognition` repo under `Images/`. Copy it next to the notebook.
 - `cv2test.ipynb` expects the sample images next to it; update the file names if one is missing. Sample images belong to their respective owners.
 
 ## Files
 
+- `DogImage.jpg`
+- `README.md`
 - `WorkingWithImages.ipynb`
 - `cv2test.ipynb`
 - `haarcascade_eye.xml`
@@ -36,4 +37,5 @@ jupyter notebook cv2test.ipynb
 - `high-contrast-lady-bug-image-941x1024.png.webp`
 - `internal_external.png`
 - `istockphoto-177045005-1024x1024.jpg`
+- `requirements.txt`
 - `soccer-silhouette.jpg`
